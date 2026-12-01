@@ -17,3 +17,12 @@
     padding: 16px;
 }
 
+.word {
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.wordInner {
+    background-color: burlywood;
+    padding: 16px;
+}

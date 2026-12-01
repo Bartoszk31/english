@@ -8,6 +8,12 @@ export default function Home() {
             <div className={styles.classSection}>
                 <div className={styles.sectionHeader}>{'Klasa 3'}</div>
                 <div className={styles.sectionHeader}>{'Angielski'}</div>
+                <Link className={styles.linkButton} href={'/class-four/english/months-and-days'}>{'Months and Days'}</Link>
+            </div>
+
+            <div className={styles.classSection}>
+                <div className={styles.sectionHeader}>{'Klasa 3'}</div>
+                <div className={styles.sectionHeader}>{'Angielski'}</div>
                 <Link className={styles.linkButton} href={'/class-three/english/words/1'}>{'Unit 1'}</Link>
                 <Link className={styles.linkButton} href={'/class-three/english/words/2'}>{'Unit 2'}</Link>
                 <Link className={styles.linkButton} href={'/class-three/english/words/3'}>{'Unit 3'}</Link>
